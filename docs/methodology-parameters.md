@@ -1,0 +1,8 @@
+# Parâmetros metodológicos v0.5.0
+
+Configuração extraída do código de referência v0.1.0. A unidade é artigo de periódico científico, 2010–2025, com pelo menos uma afiliação institucional brasileira. Artigos e revisões são elegíveis; proceedings, editoriais e resenhas não são. A classificação AW agrega AW e PD_AW; PD é exclusivo. Redes não direcionadas, projeção por artigo, contagem integral, chaves sem acentos e pontuação. Bradford aproxima terços por fronteiras cumulativas de grupos de produtividade, sem separar empates; desempate de apresentação por título. HHI usa participações por periódico; CR5 usa os cinco primeiros. Rarefação sem reposição de PD ao tamanho de AW, 10.000 iterações, gerador NumPy default_rng único, estrito antes de ampliado, quantis 2,5% e 97,5%, caudas com correção +1. Não é teste populacional. Ano analítico usa data indexada com fallback para ano indexado.
+
+O JSON externaliza constantes computacionais; critérios humanos, correções por ID e mapeamentos históricos continuam no código e nos registros de auditoria. Alterar parâmetros constitui novo experimento, não reprodução do baseline. O dicionário inventaria todos os campos dos 49 CSV de referência; campos sem definição confirmada estão marcados PENDENTE. Não contém valores individuais.
+
+## Instalação
+Copiar config/, docs/ e scripts/ para a raiz do repositório. Executar `python scripts/reproduce_parameterized.py` e `make verify` usando o verificador já corrigido no Mac. O script original não é substituído. O script parametrizado escreve em results/generated; preservar resultados locais antes da execução se necessário.

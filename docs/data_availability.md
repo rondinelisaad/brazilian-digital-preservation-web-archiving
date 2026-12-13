@@ -1,0 +1,4 @@
+# Disponibilidade dos dados — proposta
+O estudo utiliza um universo deduplicado de 2.021 registros, com 696 no cenário ampliado e 617 no estrito. Os insumos congelados e resultados de referência são mantidos em ambiente restrito. A reprodução computacional foi validada localmente para 49 arquivos na RC4. A disponibilização pública do código, documentação e resultados agregados está condicionada à revisão de direitos e de conteúdo. Acesso aos dados restritos poderá ser avaliado mediante solicitação, sujeito às permissões das fontes; não há garantia de fornecimento. DOI e endereço do depósito ainda não atribuídos. A recuperação integral das buscas originais não foi demonstrada.
+
+O subconjunto bibliográfico candidato contém 536 registros (86,87%); não substitui o corpus analítico. Configuração aprovada em 13/12/2026; direitos e publicação pendentes.

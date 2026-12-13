@@ -1,0 +1,1 @@
+MIT text prepared for original code only. Copyright attribution confirmed by the author on 2026-12-13. Separate documentation and data follow DATA_LICENSE.md. No third-party rights granted. Publication HOLD.

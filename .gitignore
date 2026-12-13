@@ -1,0 +1,15 @@
+data/private/
+results/
+.venv/
+__pycache__/
+.env
+*.pdf
+*.docx
+
+audit/private/
+audit/inventario_local.csv
+*.zip
+*.tar.gz
+*.bak
+*.pre-cow
+.DS_Store

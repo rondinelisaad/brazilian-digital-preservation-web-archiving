@@ -1,0 +1,3 @@
+Rondineli Gama Saad confirmou em 13/12/2026 a titularidade das contribuições originais, scripts, constituição do corpus e responsabilidade pelos resultados. A declaração não transfere direitos de terceiros.
+
+O acesso aberto não constitui critério de inclusão ou exclusão científica. A elegibilidade depende da pertinência temática à preservação digital e/ou ao arquivamento da Web e dos critérios temporais, documentais e geográficos. A disponibilidade do texto integral e os direitos de redistribuição são dimensões independentes. O status REVIEW_REQUIRED diz respeito à redistribuição, não à elegibilidade científica.

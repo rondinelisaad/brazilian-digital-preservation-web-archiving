@@ -1,0 +1,29 @@
+{
+  "year_start": 2010,
+  "year_end": 2025,
+  "recent_since": 2020,
+  "pd_categories": [
+    "PD"
+  ],
+  "aw_categories": [
+    "AW",
+    "PD_AW"
+  ],
+  "bradford_zones": 3,
+  "cr_top": 5,
+  "rarefaction_iterations": 10000,
+  "random_seed": 20261212,
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "scenario_order": [
+    "estrito",
+    "ampliado"
+  ],
+  "expected_counts": {
+    "universe": 2021,
+    "expanded": 696,
+    "strict": 617
+  }
+}
