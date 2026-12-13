@@ -1,5 +1,5 @@
 # Produção científica brasileira sobre preservação digital e arquivamento da Web (2010–2025)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160710.svg)](https://doi.org/10.5281/zenodo.25160710)
 **1.0.0 — publication HOLD / publicação condicionada.**
 
 Estudo bibliométrico de artigos de periódicos com afiliação institucional brasileira. Universo deduplicado: 2.021 registros; cenário ampliado: 696; estrito: 617. O dataset candidato separado contém 536 registros (86,87% do estrito), não substituindo os insumos analíticos.

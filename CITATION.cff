@@ -5,3 +5,8 @@ version: 1.0.0
 authors:
   - family-names: Saad
     given-names: Rondineli Gama
+doi: 10.5281/zenodo.25160710
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25160709
+    description: Concept DOI identifying all versions of the software.

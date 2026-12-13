@@ -1,4 +1,5 @@
 # Brazilian digital preservation and web archiving (2010–2025)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160710.svg)](https://doi.org/10.5281/zenodo.25160710)
 
 **1.0.0 — publication HOLD / publicação condicionada.**
 
