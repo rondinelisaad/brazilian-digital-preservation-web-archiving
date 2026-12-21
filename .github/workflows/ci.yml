@@ -5,15 +5,18 @@ permissions:
 jobs:
   synthetic:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ['3.13']
+    env:
+      PANDAS_COPY_ON_WRITE: "1"
+      PYTHONWARNINGS: error
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
+          python-version: "3.12.13"
       - run: python scripts/check_public_tree.py
-      - run: python -m pip install -r requirements.txt
+      - run: sha256sum -c MANIFEST.sha256
+      - run: python -m pip install -r requirements-lock.txt
+      - run: python -m pip check
       - run: python -m compileall -q scripts tests
       - run: python -m unittest discover -s tests -p 'test_*synthetic.py' -v

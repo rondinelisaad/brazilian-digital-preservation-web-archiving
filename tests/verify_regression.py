@@ -4,12 +4,25 @@ from pandas.testing import assert_frame_equal
 
 def normalize(d, name):
     if name.endswith('_bradford.csv'):
-        assert d.acumulado.equals(d.artigos.cumsum()), 'Invalid cumulative counts'
-        d=d.sort_values(['artigos','periodico_canonico'],ascending=[False,True]).copy()
-        d['acumulado']=d.artigos.cumsum()
-    elif 'nome_chave' in d: d=d.sort_values('nome_chave')
-    elif 'origem' in d: d=d.sort_values(['origem','destino'])
+        assert d.acumulado.equals(
+            d.artigos.cumsum()
+        ), 'Invalid cumulative counts'
+
+        d = d.sort_values(
+            ['artigos', 'periodico_canonico'],
+            ascending=[False, True]
+        ).assign(
+            acumulado=lambda df: df.artigos.cumsum()
+        )
+
+    elif 'nome_chave' in d:
+        d = d.sort_values('nome_chave')
+
+    elif 'origem' in d:
+        d = d.sort_values(['origem', 'destino'])
+
     return d.reset_index(drop=True)
+
 
 def compare(a,b,name):
     assert_frame_equal(normalize(a,name),normalize(b,name),check_exact=False,rtol=1e-10,atol=1e-12)
