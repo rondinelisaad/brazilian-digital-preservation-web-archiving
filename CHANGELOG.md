@@ -1,3 +1,17 @@
+## 1.0.1 — candidate
+
+Preparation and integrated validation: 2026-12-20.
+
+- Correct public distribution to match private scientific baseline 1.0.0-rc5, including temporal hierarchy, regression verifier and four temporal tests.
+- Pin direct and transitive dependencies; establish Python 3.12.13 reference runtime.
+- Validate 14/14 scientific components, 49/49 reference comparisons and 8/8 synthetic tests, including a new local virtual environment.
+- Update bilingual documentation and publication controls.
+- Preserve original private baseline and previous public version.
+
+This corrects the public distribution; it does not introduce a new private scientific baseline. Earlier RC5 entries below describe the historical public distribution, not the final private RC5 implementation.
+
+---
+
 ## v1.0.0-rc2 — revisão parcial de autoria
 
 Duas correções locais com evidência SciELO; 92 divergências permanecem pendentes. Sem fusões globais. Referências recalculadas; RC1 preservada.

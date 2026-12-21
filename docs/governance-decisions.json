@@ -1,0 +1,59 @@
+{
+  "version": "1.0.1",
+  "approval_date": "2026-12-20",
+  "approval_statement": "aprovo GOV-01 a GOV-10",
+  "approved_decisions": [
+    {
+      "id": "GOV-01",
+      "decision": "Original software licensed under MIT.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-02",
+      "decision": "Original documentation, results and methodological decisions licensed under CC BY 4.0.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-03",
+      "decision": "Open publication of bibliographic metadata where redistribution is permitted.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-04",
+      "decision": "Suppress unnecessary email addresses in public derivatives while preserving originals.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-05",
+      "decision": "Publish third-party abstracts where applicable authorization is established.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-06",
+      "decision": "Publish HTML evidence according to applicable licenses.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-07",
+      "decision": "Preserve the complete validated local package.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-08",
+      "decision": "Document redistribution exceptions.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-09",
+      "decision": "Validate the public derivative before publication.",
+      "status": "APPROVED"
+    },
+    {
+      "id": "GOV-10",
+      "decision": "Software in GitHub and Zenodo; research data in Harvard Dataverse.",
+      "status": "APPROVED"
+    }
+  ],
+  "third_party_redistribution_authorization": "COMPONENT_SPECIFIC",
+  "external_publication_status": "PENDING"
+}

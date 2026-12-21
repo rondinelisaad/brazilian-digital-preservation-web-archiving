@@ -17,9 +17,11 @@ def apply_rules(frame, entries, allowed):
   mask=frame.id.str.endswith(rule['id_suffix'])
   if mask.sum()!=1 or not set(rule['fields']) <= allowed: raise ValueError('Invalid record decision')
   for field,value in rule['fields'].items(): frame.loc[mask,field]=value
-log=a[a.id.isin(exc)].copy(); log['decisao_final']=log.id.map(exc); save(log,'exclusoes'); a=a[~a.id.isin(exc)].copy(); s=s[~s.id.isin(exc)].copy(); g['cenario_analitico']=np.where(g.id.isin(s.id),'ESTRITO',np.where(g.id.isin(a.id),'APENAS_AMPLIADO','FORA')); g['motivo_rodada']=g.id.map(exc).fillna(''); save(g,'universo_rastreavel');
+log=a[a.id.isin(exc)].copy(); log['decisao_final']=log.id.map(exc); save(log,'exclusoes'); a=a[~a.id.isin(exc)].copy(); s=s[~s.id.isin(exc)].copy(); g=g.copy(); g['cenario_analitico']=np.where(g.id.isin(s.id),'ESTRITO',np.where(g.id.isin(a.id),'APENAS_AMPLIADO','FORA')); g['motivo_rodada']=g.id.map(exc).fillna(''); save(g,'universo_rastreavel');
 apply_rules(a,rules['before_authority'],{'periodico_normalizado','data_publicacao'})
-a['ano_analitico']=pd.to_numeric(a.data_publicacao.str[:4],errors='coerce').fillna(pd.to_numeric(a.ano,errors='coerce')).astype('Int64'); a['ano_indexado']=a.ano; a['periodico_canonico']=a.periodico_normalizado.map(jm).fillna(a.periodico_normalizado); a['cenario']=np.where(a.id.isin(s.id),'ESTRITO','APENAS_AMPLIADO'); a['autoridade_reutilizada']=a.id.isin(auth.index); a['autores_analise']=a.id.map(auth.autores_canonicos).fillna(a.autores); a['instituicoes_analise']=a.id.map(auth.instituicoes_canonicas).fillna(a.instituicoes_brasileiras)
+from temporal import apply_temporal
+a=apply_temporal(a,read(B/'temporal_overrides.csv').set_index('id'),P['year_start'],P['year_end'])
+a['ano_indexado']=a.ano; a['periodico_canonico']=a.periodico_normalizado.map(jm).fillna(a.periodico_normalizado); a['cenario']=np.where(a.id.isin(s.id),'ESTRITO','APENAS_AMPLIADO'); a['autoridade_reutilizada']=a.id.isin(auth.index); a['autores_analise']=a.id.map(auth.autores_canonicos).fillna(a.autores); a['instituicoes_analise']=a.id.map(auth.instituicoes_canonicas).fillna(a.instituicoes_brasileiras)
 apply_rules(a,rules['after_authority'],{'autores_analise','instituicoes_analise'})
 # RC2: article-scoped authority overrides; no global identity merges.
 overrides=pd.read_csv(B/'author_review/authority_overrides.csv',dtype=str)

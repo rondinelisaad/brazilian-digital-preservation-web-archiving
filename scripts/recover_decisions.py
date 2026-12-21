@@ -1,11 +1,12 @@
 """Document existing decisions without changing the analytical baseline."""
 from pathlib import Path
 import csv, json, collections, unicodedata, re, argparse
+from csv_utils import read_csv
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(); p.add_argument('--results',type=Path,default=ROOT/'results/generated'); args=p.parse_args()
 O=ROOT/'audit/private/decisions'; S=O/'sources'
 def read(p):
- with p.open(encoding='utf-8-sig',newline='') as f: return list(csv.DictReader(f,delimiter=';'))
+ return read_csv(p, delimiter=';')
 def save(name,rows):
  with (O/name).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter=';'); w.writeheader(); w.writerows(rows)

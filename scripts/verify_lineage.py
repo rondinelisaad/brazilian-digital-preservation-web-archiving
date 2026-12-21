@@ -1,6 +1,7 @@
 from pathlib import Path
 import csv, hashlib, json
 from collections import Counter
+from csv_utils import read_csv
 ROOT = Path(__file__).resolve().parents[1]
 H = ROOT / 'data/private/history'
 A = ROOT / 'audit/private'
@@ -9,9 +10,7 @@ def read(path):
     with path.open(encoding='utf-8-sig', newline='') as f:
         header = f.readline(); f.seek(0)
         sep = ';' if header.count(';') > header.count(',') else ','
-        rows = list(csv.DictReader(f, delimiter=sep))
-        assert all(None not in row and None not in row.values() for row in rows), path
-        return rows
+    return read_csv(path, delimiter=sep)
 def ids(rows):
     values = [r['id'] for r in rows]
     assert all(values) and len(values)==len(set(values)), 'IDs inválidos'

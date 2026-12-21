@@ -1,4 +1,11 @@
-# Disponibilidade dos dados — proposta
-O estudo utiliza um universo deduplicado de 2.021 registros, com 696 no cenário ampliado e 617 no estrito. Os insumos congelados e resultados de referência são mantidos em ambiente restrito. A reprodução computacional foi validada localmente para 49 arquivos na RC4. A disponibilização pública do código, documentação e resultados agregados está condicionada à revisão de direitos e de conteúdo. Acesso aos dados restritos poderá ser avaliado mediante solicitação, sujeito às permissões das fontes; não há garantia de fornecimento. DOI e endereço do depósito ainda não atribuídos. A recuperação integral das buscas originais não foi demonstrada.
+# Disponibilidade dos dados e do software
 
-O subconjunto bibliográfico candidato contém 536 registros (86,87%); não substitui o corpus analítico. Configuração aprovada em 13/12/2026; direitos e publicação pendentes.
+A versão candidata 1.0.1 corrige a distribuição pública para corresponder ao baseline privado 1.0.0-rc5. Em 20 de dezembro de 2026, 49/49 comparações de referência foram aprovadas segundo as regras e tolerâncias do verificador.
+
+O universo contém 2.021 registros, o cenário ampliado 696 e o estrito 617 artigos. Insumos congelados, decisões, autoridades, registros históricos e resultados nominais permanecem restritos. O acesso poderá ser avaliado mediante solicitação, sujeito às permissões das fontes e direitos aplicáveis, sem garantia de fornecimento.
+
+O subconjunto candidato de 536 registros (86,87% do estrito) não substitui o corpus analítico. Sua disponibilização depende da revisão de direitos por campo e registro. O depósito de dados é separado do software.
+
+Software 1.0.0: DOI 10.5281/zenodo.25160710. DOI conceitual: 10.5281/zenodo.25160709. DOI específico da versão 1.0.1 pendente.
+
+A recuperação integral das buscas originais não foi demonstrada. A reprodução usa insumos congelados, não repete consultas às bases e não substitui a avaliação documental independente das decisões científicas.
